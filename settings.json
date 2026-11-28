@@ -2,13 +2,13 @@
   "name": "AFKBot",
   "bot-account": {
     "username": "AFKBot",
-    "password": "",
-    "type": "offline"
+    "password": "AFKBOT",
+    "type": "online"
   },
   "server": {
-    "ip": "supsurvival.aternos.me",
+    "ip": "NexorSMP2nex.aternos.me",
     "port": 59720,
-    "version": "",
+    "version": "26.3",
     "try-creative": false
   },
   "position": {
@@ -24,10 +24,10 @@
     },
     "anti-afk": {
       "enabled": true,
-      "sneak": true
+      "sneak": false
     },
     "chat-messages": {
-      "enabled": true,
+      "enabled": false,
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
@@ -69,7 +69,7 @@
     "auto-eat": true
   },
   "beds": {
-    "pick-up-day": false,
+    "pick-up-day": true,
     "place-night": false
   },
   "discord": {
@@ -82,6 +82,6 @@
     }
   },
   "chat": {
-    "respond": true
+    "respond": false
   }
 }
