@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "NexorSMP2nex.aternos.me",
-    "port": 59720,
+    "port": 35255,
     "version": "26.3",
     "try-creative": false
   },
